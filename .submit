@@ -1,0 +1,12 @@
+
+# Submit server .submit file for
+#  Course CMSC132_03
+#  Project P7: Binary Search Tree
+
+courseName=CMSC132_03
+semester=202601
+projectNumber=P7
+courseKey=501250e1b62d63fe
+authentication.type=cas
+baseURL=https://submit.cs.umd.edu:443/spring2026
+submitURL=https://submit.cs.umd.edu:443/spring2026/eclipse/SubmitProjectViaEclipse
